@@ -1,3 +1,30 @@
+# Nepal Threads Emporium
+
+A React storefront interface prototype exploring discovery of products and sellers in a Nepali marketplace.
+
+## Interface scope
+
+- Homepage, product and category views
+- Seller listings, cart and login screens
+- Reusable Radix-based interface components
+
+This is a frontend prototype. Live payments, real seller onboarding and production authentication have not been independently verified.
+
+## Run locally
+
+Use Node.js and npm with the committed lockfile.
+
+```bash
+npm ci
+npm run dev
+```
+
+Run `npm run lint` for static checks and `npm run build` to create the Vite bundle.
+
+**Stack:** React, TypeScript, Vite, Tailwind CSS, React Router and Radix UI.
+
+## Project provenance and original development notes
+
 # Welcome to your Lovable project
 
 ## Project info
